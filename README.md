@@ -118,3 +118,30 @@ To test your solution, please run:
 
 * `./gradlew test --tests AtomicArrayWithCAS2Test` on Linux or MacOS
 * `gradlew test --tests AtomicArrayWithCAS2Test` on Windows
+
+## Online
+
+### Concurrent hash table
+
+In [`src/online/ConcurrentHashTable.kt`](src/online/ConcurrentHashTable.kt),
+implement a lock-free hash table with open addressing.
+When the current table is full, create a new one of twice the capacity,
+and move all the elements to it, cooperating with concurrent operations.
+
+To test your solution, please run:
+
+* `./gradlew test --tests ConcurrentHashTableTest` on Linux or MacOS
+* `gradlew test --tests ConcurrentHashTableTest` on Windows
+
+### Parallel Dijkstra
+
+In [`src/online/Dijkstra.kt`](src/online/Dijkstra.kt),
+implement a parallel version of the Dijkstra shortest path algorithm,
+replacing the sequential priority queue with a multi-queue based one.
+Be careful with the termination condition: an empty queue
+does not mean that all nodes have been processed.
+
+To test your solution, please run:
+
+* `./gradlew test --tests DijkstraSimpleTest --tests DijkstraConcurrentStressTest` on Linux or MacOS
+* `gradlew test --tests DijkstraSimpleTest --tests DijkstraConcurrentStressTest` on Windows

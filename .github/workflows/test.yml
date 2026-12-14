@@ -23,6 +23,9 @@ jobs:
           - MSQueueWithLinearTimeRemoveTest
           - MSQueueWithConstantTimeRemoveTest
           - AtomicArrayWithCAS2Test
+          - ConcurrentHashTableTest
+          - DijkstraSimpleTest
+          - DijkstraConcurrentStressTest
     steps:
       - uses: actions/checkout@v7
 
